@@ -168,7 +168,7 @@ Deploy to production
 👨‍💻 Author
 
 Apurv Anand
-GitHub: https://github.com/YOUR_USERNAME
+GitHub: https://github.com/apurv-anand-dev/luxe-market-mern
 
 
 ---
