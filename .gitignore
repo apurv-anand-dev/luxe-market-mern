@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build folders
+build/
+dist/
+
+# IDE files
+.vscode/
+.idea/
+
+# Coverage
+coverage/
+
+# React build
+client/build/
+
+# Optional: if server has its own node_modules
+server/node_modules/
+client/node_modules/
